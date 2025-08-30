@@ -1,0 +1,191 @@
+{
+  "Compliance": [
+    {
+      "name": "Data Security & Governance\n                                          Transform your information protection with a human-centric, omni-channel approach.",
+      "url": "https://www.proofpoint.com/us/products/defend-data"
+    },
+    {
+      "name": "Data Security Posture Management",
+      "url": "https://www.proofpoint.com/us/products/data-security-posture-management"
+    },
+    {
+      "name": "Modernize Compliance and Archiving",
+      "url": "https://www.proofpoint.com/us/solutions/enable-intelligent-compliance"
+    },
+    {
+      "name": "Proofpoint vs. Abnormal Security",
+      "url": "https://www.proofpoint.com/us/compare/proofpoint-vs-abnormal-security"
+    },
+    {
+      "name": "Cybersecurity Academy",
+      "url": "https://www.proofpoint.com/us/cybersecurityacademy"
+    },
+    {
+      "name": "Privacy and Trust",
+      "url": "https://www.proofpoint.com/us/legal/trust"
+    },
+    {
+      "name": "Proofpoint Cybersecurity Academy",
+      "url": "https://proofpointcybersecurityacademy.adobelearningmanager.com"
+    },
+    {
+      "name": "Alignment with NIST Cybersecurity Framework and NIS2",
+      "url": "https://www.proofpoint.com/us/legal/trust/alignment-with-nist-cybersecurity-framework-and-nis2"
+    },
+    {
+      "name": "Digital Operational Resilience Act (DORA) FAQs",
+      "url": "https://www.proofpoint.com/us/legal/trust/dora-faqs"
+    },
+    {
+      "name": "Contact now",
+      "url": "https://www.proofpoint.com/us/legal/contact",
+      "type": "compliance_document"
+    },
+    {
+      "name": "Data Processing And Retention",
+      "url": "https://www.proofpoint.com/us/legal/trust/data-processing-and-retention",
+      "type": "known_compliance_doc"
+    },
+    {
+      "name": "Data Privacy And Security Information Sheets",
+      "url": "https://www.proofpoint.com/us/legal/trust/data-privacy-and-security-information-sheets",
+      "type": "known_compliance_doc"
+    },
+    {
+      "name": "Contracts",
+      "url": "https://www.proofpoint.com/us/legal/trust/contracts",
+      "type": "known_compliance_doc"
+    },
+    {
+      "name": "Proof Of Concept Poc And Faqs",
+      "url": "https://www.proofpoint.com/us/legal/trust/proof-of-concept-poc-and-faqs",
+      "type": "known_compliance_doc"
+    },
+    {
+      "name": "Proofpoint Cloud App Security Broker",
+      "url": "https://www.proofpoint.com/us/legal/trust/casb",
+      "source_page": "https://www.proofpoint.com/us/legal/trust/data-privacy-and-security-information-sheets"
+    }
+  ],
+  "Reports": [],
+  "Certifications": [
+    {
+      "name": "Comparing Proofpoint\n                                          Evaluating cybersecurity vendors? Check out our side-by-side comparisons.",
+      "url": "https://www.proofpoint.com/us/compare"
+    },
+    {
+      "name": "View comparisons",
+      "url": "https://www.proofpoint.com/#"
+    },
+    {
+      "name": "Social Media Protection Partners",
+      "url": "https://www.proofpoint.com/us/partners/digital-risk-and-compliance-partners"
+    },
+    {
+      "name": "Environmental, Social, and Governance",
+      "url": "https://www.proofpoint.com/us/legal/esg"
+    },
+    {
+      "name": "Policies And Procedures Toms And Product Certifications",
+      "url": "https://www.proofpoint.com/us/legal/trust/policies-and-procedures-toms-and-product-certifications",
+      "type": "known_compliance_doc"
+    }
+  ],
+  "Policies": [
+    {
+      "name": "Terms and conditions",
+      "url": "https://www.proofpoint.com/us/legal/license"
+    },
+    {
+      "name": "Privacy Policy",
+      "url": "https://www.proofpoint.com/us/legal/privacy-policy"
+    }
+  ],
+  "Legal": [
+    {
+      "name": "Legal And Regulatory Landscape",
+      "url": "https://www.proofpoint.com/us/legal/trust/legal-and-regulatory-landscape",
+      "type": "known_compliance_doc"
+    }
+  ],
+  "Data_Processing": [
+    {
+      "name": "Data Processing Agreement",
+      "url": "https://www.proofpoint.com/us/legal/trust/data-processing-agreement",
+      "type": "known_compliance_doc"
+    },
+    {
+      "name": "Subprocessors By Location",
+      "url": "https://www.proofpoint.com/us/legal/trust/subprocessors-by-location",
+      "type": "known_compliance_doc"
+    }
+  ],
+  "AI_Ethics": [
+    {
+      "name": "Skip to main content",
+      "url": "https://www.proofpoint.com/#main-content"
+    },
+    {
+      "name": "Email Protection",
+      "url": "https://www.proofpoint.com/us/products/email-protection"
+    },
+    {
+      "name": "Adaptive Email DLP",
+      "url": "https://www.proofpoint.com/us/products/adaptive-email-dlp"
+    },
+    {
+      "name": "Email Fraud Defense",
+      "url": "https://www.proofpoint.com/us/products/email-protection/email-fraud-defense"
+    },
+    {
+      "name": "Secure Email Relay",
+      "url": "https://www.proofpoint.com/us/products/email-security-and-protection/secure-email-relay"
+    },
+    {
+      "name": "Ensure Acceptable GenAI Use",
+      "url": "https://www.proofpoint.com/us/solutions/ensure-acceptable-genai-use"
+    },
+    {
+      "name": "Authenticate Your Email",
+      "url": "https://www.proofpoint.com/us/solutions/email-authentication-with-dmarc"
+    },
+    {
+      "name": "Combat Email and Cloud Threats",
+      "url": "https://www.proofpoint.com/us/solutions/combat-email-and-cloud-threats"
+    },
+    {
+      "name": "Email Security",
+      "url": "https://www.proofpoint.com/us/search?content%5Bquery%5D=Email%20Security"
+    },
+    {
+      "name": "Email Fraud",
+      "url": "https://www.proofpoint.com/us/search?content%5Bquery%5D=Email%20Fraud"
+    },
+    {
+      "name": "Email Fraud Defense",
+      "url": "https://emaildefense.proofpoint.com/login.php"
+    },
+    {
+      "name": "Sendmail Support Log-in",
+      "url": "https://proofpointcommunities.force.com/community"
+    },
+    {
+      "name": "Français",
+      "url": "https://www.proofpoint.com/fr"
+    },
+    {
+      "name": "Information Security Registered Assessors Program (IRAP) - Email Protection",
+      "url": "https://www.proofpoint.com/us/legal/trust/irap-email-protection"
+    },
+    {
+      "name": "Artificial Intelligence",
+      "url": "https://www.proofpoint.com/us/legal/trust/artificial-intelligence",
+      "type": "known_compliance_doc"
+    },
+    {
+      "name": "Proofpoint Browser, Email and TAP URL Isolation",
+      "url": "https://www.proofpoint.com/us/legal/trust/browser-email-and-tap-url-isolation",
+      "source_page": "https://www.proofpoint.com/us/legal/trust/data-privacy-and-security-information-sheets"
+    }
+  ]
+}
